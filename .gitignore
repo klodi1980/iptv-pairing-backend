@@ -1,0 +1,4 @@
+﻿node_modules/
+pairing.db
+.env
+.DS_Store
